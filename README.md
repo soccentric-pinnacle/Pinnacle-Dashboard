@@ -42,3 +42,12 @@ Use the repository Makefiles and package manifests. The primary automated bounda
 
 - Tests require a compatible backend, authentication, and representative device data.
 - No claim is made that all routes, screens, SSE states, or destructive operations have been manually exercised.
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
